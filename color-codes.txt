@@ -1,0 +1,3 @@
+color = #fff9df
+font-family = Arvo, serif
+h1 (font-size) = 2rem

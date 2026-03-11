@@ -1,0 +1,208 @@
+
+@media (max-width: 768px){
+    .hamburger{
+        display: flex;
+    }
+
+    .nav-links{
+        position: absolute;
+        display: block;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #a47e01;
+        text-align: center;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+
+    .nav-links li{
+        padding: 15px 0;
+    }
+    .sign-up-link{
+        display: none;
+    }
+    .navLinks-container{
+        display: none;
+    }
+
+    /* SHOW MENU WHEN CHECKBOX IS CHECKED */
+    #menu:checked ~ .nav-links{
+        max-height: 300px;
+    }
+
+    /* ANIMATE HAMBURGER MENU ICON TO X */
+    #menu:checked + .hamburger span:nth-child(1){
+        transform: rotate(45deg) translate(9px, 9px);
+    }
+
+    #menu:checked + .hamburger span:nth-child(2){
+        opacity: 0;
+    }
+
+    #menu:checked + .hamburger span:nth-child(3){
+        transform: rotate(-45deg) translate(5px, -5px);
+    }
+}
+
+@media(min-width: 768px){
+    .navbar{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .navbar img{
+        width: 100px;
+    }
+
+    .nav-links li a{
+        text-decoration: none;
+        /* background-color: #624c05; */
+        font-family: 'Poppins', sans-serif;
+        color: #ffffff;
+        padding-inline: 30px;
+        padding-block: 15px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+    .nav-links{
+        gap: 0px;
+    }
+    .navLinks-container{
+        background-color: #624c05;
+        border-radius: 10px;
+        padding-block: 10px;
+        border: 1px solid #c9c9c9;
+    }
+
+    .nav-links li a:hover{
+        color: #ffc97d;
+    }
+    .sign-up-link{
+        border-radius: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #fff9df;
+        border: 3px solid #624c05;
+        font-weight: 600;
+    }
+    .sign-up-link a{
+        text-decoration: none;
+        color: #624c05;
+    }
+    .sign-up-link a:hover{
+        color: #ffc97d;
+    }
+
+/* HERO SECTION STYLING HERE */
+    .hero-section{
+        flex-direction: row;
+        width: 90%;
+        margin: 0 auto;
+    }
+    .hero-section h1{
+        width: 700px;
+        font-size: 4rem;
+        padding-top: 7rem;
+        margin-right: 16rem;
+    }
+    .hero-section img{
+        width: 400px;
+    }
+    .hero-section p{
+        font-size: 1.1rem;
+        width: 450px;
+    }
+    .hero-buttons{
+        text-align: left;
+    }
+    .hero-btn1,.hero-btn2{
+        border-radius: 22px;
+        font-size: 0.9rem;
+        padding: 0.9rem;
+        width: 150px;
+    }
+
+    /* SECTION ONE STYLING HERE */
+.section-one{
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    margin: 0 auto;
+}
+.section-one img{
+    width: 400px;
+    margin-right: 4rem;
+}
+.section1-text{
+    padding-left: 1.5rem;
+    padding-top: 2rem;
+}
+.section1-text h2{
+    font-size: 3.5rem;
+}
+.cheese-story1{
+    font-size: 1.5rem;
+}
+.cheese-story2,.cheese-story3{
+    font-size: 1.2rem;
+    width: 580px;
+}
+.sub-section-one-btn{
+    text-align: left;
+    }
+.sect-one-btn{
+    border-radius: 22px;
+    font-size: 0.9rem;
+    padding: 0.9rem;
+    width: 150px;
+    }
+
+/* SECTION TWO STYLING HERE */
+.cake-menu-container{
+    display: flex;
+    flex-direction: row;
+    gap: 6rem;
+    }
+.section-two h2{
+    font-size: 3.5rem;
+    }
+
+
+/* SECTION THREE STYLING HERE */
+.section-three-divContainer{
+    display: flex;
+    flex-direction: row;
+    gap: 6rem;
+    }
+.section-three h2{
+    font-size: 3.5rem;
+}
+.sect-three-heading p{
+    font-size: 1.1rem;
+}
+.section-three-subDiv p{
+    font-size: 1rem;
+}
+.section-three-subDiv a{
+    font-size: 1rem;
+}
+
+/* SECTION FOUR STYLING HERE */
+.section-four{
+    flex-direction: row;
+    justify-content: center;
+    gap: 28rem;
+}
+.div-one p{
+    font-size: 1rem;
+}
+.footer{
+    text-align: left;
+    margin-left: 15rem;
+}
+
+
+}
+
+
